@@ -69,12 +69,6 @@ cleanup.interval.seconds=30
 Ссылка удалена.
 ```
 
-В headless-среде (CI, SSH, WSL без GUI) `open` напечатает:
-
-```
-(Браузер недоступен. Скопируйте URL: https://www.baeldung.com/java-9-http-client)
-```
-
 ## Архитектура
 
 ```
